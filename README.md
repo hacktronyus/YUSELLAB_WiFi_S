@@ -17,6 +17,6 @@ YUSELLAB_WiFi_S is a professional firmware for ESP32 that transforms a simple mi
 | **SELECT BTN** | **GPIO 12** | Action (Connect to GND) |
 
 ## 📥 Installation
-1. Download `YUSELLAB_WiFi_S_V1.bin` from the **Releases** section.
+1. Download `YUSELLAB_WiFi_S.bin` from the [Latest Release](https://github.com/yusellab/YUSELLAB_WiFi_S/releases/latest).
 2. Use the official **Espressif Flash Download Tool**: [Download Here](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html).
 3. Connect your ESP32 and flash the `.bin` file at address `0x0`.
